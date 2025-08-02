@@ -1,0 +1,388 @@
+/* color scheme */
+:root {
+  --navbar: #16325b;
+  --navlinks: #000;
+  --hover: #4db2ce;
+}
+
+.container {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  animation: fadeIn 1s ease-in-out;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  background-color: var(--navbar);
+  font-size: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  animation: slideDown 0.6s ease;
+}
+
+.navbar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  padding: 1rem 2rem;
+  gap: 1rem;
+}
+
+.navbar-top .logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-top .search {
+  flex-grow: 1;
+  max-width: 500px;
+  margin: 0 1rem;
+}
+
+.navbar-top .right-panel {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  padding: 1rem 2rem 1rem 2rem;
+  flex-wrap: wrap;
+  background-color: var(--hover);
+}
+
+.nav-links {
+  display: flex;
+  gap: 10rem;
+}
+
+.nav-links a {
+  color: var(--navlinks);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  font-size: 1.25rem;
+}
+
+.nav-links a:hover {
+  color: var(--navlinks);
+  text-decoration: underline;
+}
+
+.icons {
+  display: flex;
+  gap: 5rem;
+  align-items: center;
+  size: 3rem;
+}
+
+.icon {
+  padding: 0.6rem;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  background-color: transparent;
+  color: #fff;
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon:hover {
+  background-color: var(--hover);
+  cursor: pointer;
+  transform: scale(1.15) rotate(3deg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 30px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: box-shadow 0.3s ease;
+  flex: 1;
+  height: auto;
+}
+
+.search:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+#search_icon {
+  color: #00277b;
+  margin-right: 0.6rem;
+  font-size: 1rem;
+}
+
+#search_box {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 1rem;
+  color: #333;
+  width: 120%;
+}
+
+#search_box::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.logo img {
+  height: 3.5rem;
+  width: auto;
+  animation: bounceIn 1s ease;
+  font-size: 2rem;
+}
+
+.hero {
+  background-image: url("background\ image.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 700px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  animation: bouncePets 1s ease;
+  top: -14dvh;
+  margin-bottom: -100px;
+}
+
+.hero-content {
+  width: 100%;
+  padding-left: 5%;
+  animation: bouncePets 1s ease;
+}
+
+.hero-text {
+  background-color: transparent;
+  padding: 1rem 2rem;
+  border-radius: 20px;
+  display: inline-block;
+
+  animation: bouncePets 1s ease;
+}
+
+.hero-text h1 {
+  font-size: 3.8rem;
+  color: var(--navbar);
+  margin-top: 0rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 1.5rem;
+  color: #444;
+  font-weight: 500;
+  margin-top: 0;
+  margin-bottom: 15rem;
+}
+
+.hero:hover,
+.hero:hover .hero-content,
+.hero:hover .hero-text {
+  animation: bouncePets 0.6s ease;
+}
+
+@keyframes bouncePets {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.banner-img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.scroll-container {
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  padding-bottom: 1rem;
+  margin-top: 1rem 0;
+}
+
+/* Turn the product grid into a horizontal row */
+
+.product-row {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: nowrap;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  max-width: 3000px;
+  margin: 0;
+}
+
+/* Prevent shrinking and force width for cards */
+.product-card {
+  min-width: 150px;
+  flex: 0 0 auto;
+  max-width: 200px;
+}
+.scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.scroll-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 10px;
+}
+
+.product-card {
+  min-width: 250px;
+  flex-shrink: 0;
+}
+
+.product-section {
+  padding: 4rem 0rem;
+  text-align: center;
+  background: linear-gradient(to bottom, #7cb0bd, #addde6);
+  background: linear-gradient(to bottom right, #ffffff, #e6f9f9);
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+
+.product-section h2 {
+  font-size: 2.2rem;
+  color: #3592e3;
+  margin-bottom: 2rem;
+  animation: popIn 0.8s ease-in-out;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: zoomIn 0.6s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: fill;
+  border-radius: 16px;
+  margin-bottom: 1rem;
+  animation: fadeIn 0.8s ease;
+  margin-right: 7rem;
+}
+
+.product-card h3 {
+  color: #3093e5;
+  font-size: 1.2rem;
+  margin: 0.5rem 5rem;
+  align-content: top;
+}
+
+.add-cart {
+  background-color: #003f88;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  align-items: center;
+  margin-left: 3.8rem;
+}
+
+.add-cart:hover {
+  background-color: #dac61a;
+  transform: scale(1.1);
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
